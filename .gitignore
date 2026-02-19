@@ -1,0 +1,6 @@
+*.csv
+data/
+Crime_Data_from_2020_to_Present.csv
+.ipynb_checkpoints/
+__pycache__/
+.venv/

@@ -15,7 +15,6 @@ By predicting where crime is likely to occur using Machine Learning and then mat
 
 ### Tech Stack
 * Language: Python 3.x
-* Data API: Socrata (sodapy)
 * Database: MySQL
 * Libraries: Pandas, NumPy, Scikit-learn, TensorFlow/Keras, PuLP
 * Visualization: Tableau, Seaborn
